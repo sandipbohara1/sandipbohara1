@@ -28,6 +28,17 @@ I build systems that span **hardware and software**: firmware on a microcontroll
 
 ---
 
+<a id="projects-overview"></a>
+## ⚡ Projects at a Glance
+
+<sub>Click any workflow to jump to that project.</sub>
+
+<a href="#smart-road"><img src="./assets/nav-smartroad.svg" alt="Smart Road Condition Monitor workflow" width="100%" /></a>
+<a href="#worksphere"><img src="./assets/nav-worksphere.svg" alt="WorkSphere workflow" width="100%" /></a>
+<a href="#numguess"><img src="./assets/nav-numguess.svg" alt="NumGuess workflow" width="100%" /></a>
+
+---
+
 ## 🎯 What I Do
 
 <table>
@@ -95,92 +106,56 @@ I build systems that span **hardware and software**: firmware on a microcontroll
 
 ## 🚀 Featured Projects
 
-### 🛣️ [Smart Road Condition Monitor](https://github.com/sandipbohara1/SmartRoadMonitor)
+<a id="smart-road"></a>
+### 🛣️ Smart Road Condition Monitor
+
 *Capstone project, 2-person team. An end-to-end IoT road-safety platform that detects ice, snow, and dry asphalt in real time, measuring actual road conditions that weather APIs can't.*
 
-```mermaid
-flowchart LR
-    A["🌡️ Pico 2 W Sensor Node<br/>IR · DHT22 · Spectral"] -- "LoRa 915 MHz" --> B["📡 LoRa-to-Wi-Fi Gateway<br/>Pico W"]
-    B -- "HTTP POST (JSON)" --> C["⚙️ ASP.NET Core API<br/>risk classification"]
-    C --> D[("🗄️ SQL Server<br/>EF Core")]
-    D --> E["🗺️ Dashboard<br/>Chart.js · Google Maps"]
-```
+<img src="./assets/flow-smartroad.svg" alt="Smart Road Condition Monitor detailed workflow" width="100%" />
 
-- **Firmware:** MicroPython on a Pico 2 W reading an MLX90614 IR sensor, DHT22, and AS7343 spectral sensor over two I2C buses, with a custom I2C driver adapter layer
-- **Signal processing:** Turns raw spectral channels into VIS mean, NIR/green ratio, and whiteness index features for surface classification
-- **Backend:** ASP.NET Core Minimal API with device CRUD, sensor ingestion, and server-side Low/Medium/High risk calculation instead of trusting the device
-- **Frontend:** Live charts, location and time filters, ice/snow alert popups, and safe-route suggestions with the Google Maps Directions Service
+- **Firmware:** wrote the MicroPython sensor node and an I2C adapter layer connecting `machine.I2C` to the AS7343 library, reading the MLX90614 directly from its registers
+- **Backend:** ASP.NET Core Minimal API with server-side classification, so surface type and risk are recalculated instead of trusting the device
+- **Data:** SQL Server schema (Devices, SensorData, Admins) accessed through EF Core and LINQ
+- **Validated** end to end with recorded ice, snow, and asphalt runs, from sensor through LoRa and database to dashboard and map alerts
 
-<img src="https://img.shields.io/badge/MicroPython-2B2728?style=flat-square" /> <img src="https://img.shields.io/badge/LoRa-0A66C2?style=flat-square" /> <img src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square" /> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logoColor=black" />
+<img src="https://img.shields.io/badge/MicroPython-2B2728?style=flat-square" /> <img src="https://img.shields.io/badge/LoRa-0A66C2?style=flat-square" /> <img src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square" /> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" /> <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square" />
+
+**[View the repo](https://github.com/sandipbohara1/SmartRoadMonitor)** · [Back to overview](#projects-overview)
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👥 <a href="https://github.com/sandipbohara1/WorkSphere">WorkSphere</a></h3>
-      <p>Employee management and direct messaging platform built with security first.</p>
-      <ul>
-        <li>bcrypt hashing, sessions, protected routes, and input sanitization</li>
-        <li>RBAC with privilege ranks that prevent privilege escalation</li>
-        <li>MySQL stored procedures and transactions with rollback</li>
-        <li>RESTful messaging API with prepared statements against SQL injection</li>
-        <li>Messenger-style UI: send, edit, and unsend with AJAX polling</li>
-      </ul>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" />
-      <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square" />
-      <img src="https://img.shields.io/badge/AJAX-555555?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/sandipbohara1/NumGuess">NumGuess</a></h3>
-      <p>Multiplayer-style number guessing game over raw TCP sockets.</p>
-      <ul>
-        <li>C# async/await server with non-blocking connection handling</li>
-        <li>Structured JSON messaging with System.Text.Json</li>
-        <li>Listener restarts automatically after disconnects</li>
-        <li>Python client proving cross-language interoperability</li>
-      </ul>
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" />
-      <img src="https://img.shields.io/badge/WinForms-0078D4?style=flat-square" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" />
-      <img src="https://img.shields.io/badge/TCP_Sockets-555555?style=flat-square" />
-    </td>
-  </tr>
-</table>
+<a id="worksphere"></a>
+### 👥 WorkSphere
 
----
+*Employee management and direct messaging platform where authentication and access control come first.*
 
-## 💼 Experience
+<img src="./assets/flow-worksphere.svg" alt="WorkSphere detailed workflow" width="100%" />
 
-<details open>
-<summary><b>Web Developer</b> · Point Zero · <i>Jan 2022 – Mar 2026</i></summary>
+- **Security:** bcrypt hashing, session authentication, protected routes, and input sanitization
+- **RBAC:** numeric privilege ranks mean users can never assign a role higher than their own
+- **Data integrity:** MySQL stored procedures with transactions and rollback, and roles still assigned to users can't be deleted
+- **Messaging:** a RESTful API with `.htaccess` routing and prepared statements against SQL injection
+
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" /> <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square" /> <img src="https://img.shields.io/badge/AJAX-555555?style=flat-square" /> <img src="https://img.shields.io/badge/RBAC-2E7D32?style=flat-square" />
+
+**[View the repo](https://github.com/sandipbohara1/WorkSphere)** · [Back to overview](#projects-overview)
+
 <br/>
 
-- Cut backend **API latency by ~30%** by profiling and tuning SQL Server queries, T-SQL stored procedures, and indexes, including high-throughput IoT payload ingestion
-- Reduced **production defects by ~25%** through full-stack root cause analysis across UI, API, and database layers
-- Refactored ASP.NET Core services and REST APIs, added structured logging and centralized exception handling
-- Automated builds and deployments with **Azure DevOps CI/CD**, expanded unit and integration test coverage, and enforced Git branching with peer reviews
-- Gathered requirements, documented technical design, ran UAT, and built SSRS reports for business users
+<a id="numguess"></a>
+### 🎯 NumGuess
 
-</details>
+*Client-server number guessing game over raw TCP sockets, built to prove two languages can share one protocol.*
 
-<details>
-<summary><b>Administrator</b> · Kitimat Taxi · <i>Jun 2026 – Present</i></summary>
-<br/>
+<img src="./assets/flow-numguess.svg" alt="NumGuess detailed workflow" width="100%" />
 
-- Leading the company's digital transformation from paper-based dispatch to a real-time digital dispatch system
-- Gathered requirements through stakeholder interviews, evaluated software options, and ran a phased rollout with end-user training
+- **Server:** C# / .NET with async/await, so connections never block, and a listener that restarts after disconnects
+- **Protocol:** structured JSON messages using System.Text.Json
+- **Interoperability:** an independently built Python 3 client talks to the C# server across two runtimes
 
-</details>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/WinForms-0078D4?style=flat-square" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" /> <img src="https://img.shields.io/badge/TCP_Sockets-555555?style=flat-square" />
 
-<details>
-<summary><b>Front-End Developer Intern</b> · Karma Point · <i>May 2021 – Jan 2022</i></summary>
-<br/>
-
-- Built responsive, mobile-first pages with HTML5, CSS3 (Flexbox/Grid), and JavaScript, integrated REST APIs with Fetch/AJAX, and fixed cross-browser issues
-
-</details>
+**[View the repo](https://github.com/sandipbohara1/NumGuess)** · [Back to overview](#projects-overview)
 
 ---
 

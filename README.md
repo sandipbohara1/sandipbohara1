@@ -120,7 +120,10 @@ I build systems that span **hardware and software**: firmware on a microcontroll
 
 <img src="https://img.shields.io/badge/MicroPython-2B2728?style=flat-square" /> <img src="https://img.shields.io/badge/LoRa-0A66C2?style=flat-square" /> <img src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square" /> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" /> <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square" />
 
-**[View the repo](https://github.com/sandipbohara1/SmartRoadMonitor)** · [Back to overview](#projects-overview)
+<p>
+  <a href="https://github.com/sandipbohara1/SmartRoadMonitor"><img src="https://img.shields.io/badge/View_Repository-3DDC84?style=for-the-badge&logo=github&logoColor=black" alt="View SmartRoadMonitor repository" /></a>
+  <a href="#projects-overview"><img src="https://img.shields.io/badge/%E2%86%91_Back_to_Overview-30363D?style=for-the-badge" alt="Back to overview" /></a>
+</p>
 
 <br/>
 
@@ -138,7 +141,10 @@ I build systems that span **hardware and software**: firmware on a microcontroll
 
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" /> <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square" /> <img src="https://img.shields.io/badge/AJAX-555555?style=flat-square" /> <img src="https://img.shields.io/badge/RBAC-2E7D32?style=flat-square" />
 
-**[View the repo](https://github.com/sandipbohara1/WorkSphere)** · [Back to overview](#projects-overview)
+<p>
+  <a href="https://github.com/sandipbohara1/WorkSphere"><img src="https://img.shields.io/badge/View_Repository-5B9DFF?style=for-the-badge&logo=github&logoColor=white" alt="View WorkSphere repository" /></a>
+  <a href="#projects-overview"><img src="https://img.shields.io/badge/%E2%86%91_Back_to_Overview-30363D?style=for-the-badge" alt="Back to overview" /></a>
+</p>
 
 <br/>
 
@@ -155,7 +161,10 @@ I build systems that span **hardware and software**: firmware on a microcontroll
 
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" /> <img src="https://img.shields.io/badge/WinForms-0078D4?style=flat-square" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" /> <img src="https://img.shields.io/badge/TCP_Sockets-555555?style=flat-square" />
 
-**[View the repo](https://github.com/sandipbohara1/NumGuess)** · [Back to overview](#projects-overview)
+<p>
+  <a href="https://github.com/sandipbohara1/NumGuess"><img src="https://img.shields.io/badge/View_Repository-B084F5?style=for-the-badge&logo=github&logoColor=white" alt="View NumGuess repository" /></a>
+  <a href="#projects-overview"><img src="https://img.shields.io/badge/%E2%86%91_Back_to_Overview-30363D?style=for-the-badge" alt="Back to overview" /></a>
+</p>
 
 ---
 

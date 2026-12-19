@@ -12,13 +12,9 @@
 
 ## 👋 Hi, I'm Sandip
 
-I'm a Computer Engineering Technologist who likes building things that connect the physical world to software. I graduated from NAIT's Computer Engineering Technology program on the Dean's Honor List, and I have 4+ years of professional experience building production applications with ASP.NET Core and SQL Server, where my work cut API latency by about 30% and production defects by about 25%.
+I'm a Computer Engineering Technologist who likes building things that connect the physical world to software. I graduated from NAIT's Computer Engineering Technology program on the Dean's Honor List, and I work across the stack with ASP.NET Core, C#, and SQL Server.
 
 Beyond web development, I write embedded C and MicroPython firmware, connect sensors over I2C, UART, and SPI, send data over LoRa, Wi-Fi, and MQTT, and program PLCs in ladder logic. My capstone project, a road-condition monitor, carries a reading from a sensor all the way to an alert on a map, and that kind of end-to-end work is what I enjoy most.
-
-<p align="center">
-  <img src="./assets/about-stats.svg" alt="4+ years of experience, ~30% faster backend APIs, ~25% fewer production defects, 3 domains: Web, Embedded, PLC" width="100%" />
-</p>
 
 ---
 

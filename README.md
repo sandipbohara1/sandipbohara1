@@ -12,15 +12,13 @@
 
 ## 👋 Hi, I'm Sandip
 
-I build systems that span **hardware and software**: firmware on a microcontroller, a radio link, an API, a database, and a dashboard someone can actually use. I'm a **NAIT Computer Engineering Technology** graduate (Dean's Honor List) with **4+ years** of professional web development behind me.
+I'm a Computer Engineering Technologist who likes building things that connect the physical world to software. I graduated from NAIT's Computer Engineering Technology program on the Dean's Honor List, and I have 4+ years of professional experience building production applications with ASP.NET Core and SQL Server, where my work cut API latency by about 30% and production defects by about 25%.
 
-<div align="center">
+Beyond web development, I write embedded C and MicroPython firmware, connect sensors over I2C, UART, and SPI, send data over LoRa, Wi-Fi, and MQTT, and program PLCs in ladder logic. My capstone project, a road-condition monitor, carries a reading from a sensor all the way to an alert on a map, and that kind of end-to-end work is what I enjoy most.
 
-| 🏢 Experience | ⚡ API latency | 🐞 Production defects | 🧰 Domains |
-|:---:|:---:|:---:|:---:|
-| **4+ years** | **~30% faster** | **~25% fewer** | **Web · Embedded · PLC** |
-
-</div>
+<p align="center">
+  <img src="./assets/about-stats.svg" alt="4+ years of experience, ~30% faster backend APIs, ~25% fewer production defects, 3 domains: Web, Embedded, PLC" width="100%" />
+</p>
 
 ---
 

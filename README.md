@@ -1,10 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f2027,50:203a43,100:2c5364&text=Sandip%20Bohara%20Chhetri&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=Computer%20Engineering%20Technologist&descAlignY=56&descSize=22&animation=fadeIn" alt="Sandip Bohara Chhetri" />
-
-  <a href="https://github.com/sandipbohara1">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=3DDC84&center=true&vCenter=true&width=720&lines=Software+%C2%B7+Embedded+%C2%B7+Full-Stack+%C2%B7+PLC;ASP.NET+Core+%26+SQL+Server+in+production;Embedded+C+%26+MicroPython+firmware;From+sensor+to+cloud+to+dashboard" alt="Typing intro" />
-  </a>
+  <img src="./assets/header.svg" alt="Sandip Bohara Chhetri, Computer Engineering Technologist. A robot named Pico points at a typing animation." width="100%" />
 
   <p>
     <a href="https://www.linkedin.com/in/sandip-bohara/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
